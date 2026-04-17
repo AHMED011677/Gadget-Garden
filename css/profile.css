@@ -1,0 +1,248 @@
+/* Reset styles */
+* {
+  box-sizing: border-box;
+}
+
+#wholepage {
+  font-family: "Inter", sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Header */
+.header {
+  background-color: #eef9f1;
+  padding: 15px 20px;
+  border-bottom: 1px solid #ccc;
+}
+
+.header-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Main Content */
+.main-content {
+  padding: 20px;
+  background-color: #004d30;
+  color: white;
+}
+
+.main-content h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+/* Info Section */
+.info-section {
+  margin-top: 20px;
+}
+
+.info-card {
+  background-color: white;
+  color: #004d26;
+  margin: 15px auto;
+  padding: 20px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 50px;
+}
+
+.info-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.info-header h3 {
+  font-size: 1.2rem;
+}
+
+.info-content p {
+  margin: 5px 0;
+  font-size: 1rem;
+}
+
+/* Order Section */
+.order-container {
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 10px auto;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 600px;
+}
+
+.order-container h3 {
+  font-size: 1.2rem;
+  color: #004d26;
+}
+
+.order-details {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.order-image {
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* Order Status */
+.order-status {
+  font-weight: bold;
+  padding: 5px 12px;
+  border-radius: 5px;
+  display: inline-block;
+  text-align: center;
+  width: fit-content;
+}
+
+/* Order Status Colors */
+.order-status.paid {
+  background-color: #FFD700;
+  color: #333;
+}
+
+.order-status.dispatched {
+  background-color: #007BFF;
+  color: white;
+}
+
+.order-status.delivered {
+  background-color: #28A745;
+  color: white;
+}
+
+/* Discount Banner */
+.discount {
+  width: 100vw;
+  height: 25px;
+  background-color: #78fccc;
+  color: black;
+  font-size: 15px;
+  position: static;
+  top: 0;
+  left: 0;
+  text-align: center;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .order-container {
+    width: 90%;
+  }
+
+  .order-details {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .order-image {
+    width: 80px;
+    height: 80px;
+  }
+
+  .info-card {
+    width: 95%;
+  }
+}
+
+/* ========================= CHATBOT STYLING ========================= */
+
+.chat-icon {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #007BFF; /* Blue */
+  color: white;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 24px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease;
+}
+
+.chat-icon:hover {
+  background-color: #0056b3; /* Darker Blue on Hover */
+}
+
+.chat-container {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  width: 300px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  display: none;
+  overflow: hidden;
+}
+
+.chat-box {
+  padding: 15px;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.chat-input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-top: 1px solid #ddd;
+  font-size: 14px;
+  outline: none;
+}
+
+.chat-options button {
+  background-color: #007BFF; /* Blue Buttons */
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.chat-options button:hover {
+  background-color: #0056b3; /* Darker Blue on Hover */
+}
+
+.bot-message {
+  background-color: #eef9f1;
+  color: #333;
+  padding: 8px 12px;
+  border-radius: 10px;
+  margin: 5px 0;
+}
+
+.user-message {
+  background-color: #007BFF; /* Match Blue Theme */
+  color: white;
+  padding: 8px 12px;
+  border-radius: 10px;
+  margin: 5px 0;
+  text-align: right;
+}
+
+
+
+
+
+
